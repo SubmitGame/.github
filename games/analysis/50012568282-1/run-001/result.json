@@ -1,0 +1,11 @@
+{
+  "run": "run-001",
+  "directory": "/home/runner/work/.github/.github/work/game-batches/50012568282-1/run-001",
+  "status": "failed",
+  "session_id": "ses_d7cd5d979fferzZOfnNXX47IiB",
+  "live_url": "http://127.0.0.1:4096/L2hvbWUvcnVubmVyL3dvcmsvLmdpdGh1Yi8uZ2l0aHViL3dvcmsvZ2FtZS1iYXRjaGVzLzUwMDEyNTY4MjgyLTEvcnVuLTAwMQ/session/ses_d7cd5d979fferzZOfnNXX47IiB",
+  "prompt_sha256": "82ac233bb968e30dc45272d74f5f6dd3ffc950ad0c9f15cce1a5884df80c11f4",
+  "cli_pid": 2411,
+  "exit_code": 1,
+  "elapsed_seconds": 1.81
+}
